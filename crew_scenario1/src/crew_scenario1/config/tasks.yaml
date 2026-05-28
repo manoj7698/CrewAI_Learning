@@ -1,0 +1,15 @@
+research_task:
+  description: >
+    Conduct a thorough financial analysis on the following company: {company}. 
+    Identify their TTM revenue, current EV/Revenue multiple, and estimated 3-year revenue CAGR.
+  expected_output: >
+    A structured bulleted list containing the TTM revenue, EV/Revenue multiple, and CAGR data points, citing recent quarterly performance where available.
+  agent: research_analyst
+
+synthesis_task:
+  description: >
+    Review the financial data gathered by the research analyst for {company}. 
+    Write a comprehensive investment brief summarizing the upside potential and potential structural headwinds.
+  expected_output: >
+    A clean Markdown report with sections for 'Financial Health', 'Growth Thesis', and 'Risk Profile'. Do not include generic filler.
+  agent: investment_advisor

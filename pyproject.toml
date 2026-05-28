@@ -1,0 +1,17 @@
+[project]
+name = "agent-workspace"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.1.1",
+    "crewai>=0.100.0",
+    "crewai-tools>=0.30.0",
+    "langchain-community>=0.4.1",
+    "langchain-core>=1.4.0",
+    "langchain-ollama>=1.1.0",
+    "pydantic>=2.12.5",
+]
+[project.scripts]
+run_crew = "stock_analyzer.main:run"
